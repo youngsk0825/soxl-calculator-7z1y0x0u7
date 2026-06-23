@@ -97,15 +97,15 @@
     <div id="setupForm">
       <div class="field">
         <label>예산 (총 투자 예산)</label>
-        <div class="input-row"><input type="number" id="budget" step="100" placeholder="10000"><span class="unit">USD</span></div>
+        <div class="input-row"><input type="number" id="budget" step="100" placeholder="10000" inputmode="decimal"><span class="unit">USD</span></div>
       </div>
       <div class="field">
         <label>분할 수 (별표가격에 영향)</label>
-        <div class="input-row"><input type="number" id="split" step="1" placeholder="20"><span class="unit">분할</span></div>
+        <div class="input-row"><input type="number" id="split" step="1" placeholder="20" inputmode="numeric"><span class="unit">분할</span></div>
       </div>
       <div class="field">
         <label>목표 수익률 (별표가격·매도가에 영향)</label>
-        <div class="input-row"><input type="number" id="targetRate" step="1" placeholder="20"><span class="unit">%</span></div>
+        <div class="input-row"><input type="number" id="targetRate" step="1" placeholder="20" inputmode="numeric"><span class="unit">%</span></div>
       </div>
       <button class="calc" onclick="saveSetup()">초기 조건 저장</button>
     </div>
@@ -118,15 +118,15 @@
     <div class="card-title"><span>오늘의 현황</span></div>
     <div class="field">
       <label>보유 개수</label>
-      <div class="input-row"><input type="number" id="qty" step="1" placeholder="예: 10"><span class="unit">주</span></div>
+      <div class="input-row"><input type="number" id="qty" step="1" placeholder="예: 10" inputmode="numeric"><span class="unit">주</span></div>
     </div>
     <div class="field">
       <label>평단가</label>
-      <div class="input-row"><input type="number" id="avgPrice" step="0.01" placeholder="예: 231.20"><span class="unit">USD</span></div>
+      <div class="input-row"><input type="number" id="avgPrice" step="0.01" placeholder="예: 231.20" inputmode="decimal"><span class="unit">USD</span></div>
     </div>
     <div class="field">
       <label>전일 종가 (SOXL)</label>
-      <div class="input-row"><input type="number" id="prevClose" step="0.01" placeholder="예: 233.86"><span class="unit">USD</span></div>
+      <div class="input-row"><input type="number" id="prevClose" step="0.01" placeholder="예: 233.86" inputmode="decimal"><span class="unit">USD</span></div>
     </div>
     <button class="calc" onclick="calculate()">계산하기</button>
   </div>
